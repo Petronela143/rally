@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rally Foundation | Tusobola</title>
+
+<style>
+:root { --yellow: #e89c06; --green: #1f5434; --dark: #17251c; --light: #fffbea; }
+* { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+body { font-family: Arial, sans-serif; color: var(--dark); line-height: 1.6; background: white; }
+header { background: white; padding: 10px 7%; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 2px 10px #00000012; position: sticky; top: 0; z-index: 100; }
+.logo { width: 180px; }
+nav { display: flex; gap: 25px; }
+nav a { text-decoration: none; color: var(--dark); font-weight: bold; font-size: 14px; }
+.menu-btn { display: none; border: none; background: none; font-size: 27px; cursor: pointer; }
+.hero { min-height: 570px; padding: 90px 7%; display: flex; align-items: center; color: white; background: linear-gradient(90deg, rgba(13,40,23,.93), rgba(13,40,23,.55)), url("media/file1.jpg") center/cover; }
+.hero-content { max-width: 650px; }
+.hero h1 { font-size: clamp(40px, 6vw, 68px); line-height: 1.1; margin: 20px 0; }
+.hero h1 span, .tagline { color: var(--yellow); }
+.hero p { font-size: 18px; margin-bottom: 30px; }
+.btn { display: inline-block; background: var(--yellow); color: var(--dark); padding: 14px 27px; border-radius: 5px; text-decoration: none; font-weight: bold; margin: 0 10px 10px 0; }
+.btn-green { background: var(--green); color: white; }
+section { padding: 75px 7%; }
+h2 { font-size: 34px; color: var(--green); margin-bottom: 15px; }
+.center { text-align: center; }
+#about p { margin-bottom: 15px; }
+.team { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 25px; margin-top: 20px; }
+.team img { width: 100%; border-radius: 10px; }
+.team b, .team span { display: block; }
+.vision { background: var(--green); color: white; text-align: center; }
+.vision h2, .contact h2 { color: var(--yellow); }
+.values { background: var(--light); }
+.cards, .work { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 25px; margin-top: 30px; }
+.card { background: white; padding: 30px 25px; border-radius: 10px; border-bottom: 4px solid var(--yellow); }
+.icon { font-size: 38px; }
+.work img, .work video { width: 100%; aspect-ratio: 3/4; object-fit: cover; border-radius: 10px; }
+.contact { background: var(--dark); color: white; }
+.contact-content { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+.contact a:not(.btn) { color: white; }
+.contact form { display: flex; flex-direction: column; gap: 15px; }
+.contact input, .contact textarea { padding: 14px; border: none; border-radius: 5px; font-family: inherit; }
+footer { background: #101a13; color: white; padding: 25px 7%; text-align: center; }
+@media (max-width: 800px) {
+    nav { display: none; position: absolute; top: 100%; left: 0; width: 100%; background: white; flex-direction: column; padding: 25px; }
+    nav.active { display: flex; }
+    .menu-btn { display: block; }
+    .contact-content { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img class="logo" src="media/file2.jpg" alt="Rally Foundation">
+    <button class="menu-btn" onclick="toggleMenu()" aria-label="Menu">☰</button>
+    <nav id="navigation">
+        <a href="#home" onclick="closeMenu()">Home</a>
+        <a href="#about" onclick="closeMenu()">About</a>
+        <a href="#programmes" onclick="closeMenu()">Programmes</a>
+        <a href="#impact" onclick="closeMenu()">Our Impact</a>
+        <a href="#contact" onclick="closeMenu()">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <div class="tagline">TUSOBOLA – WE CAN!</div>
+        <h1>Learn a skill. <span>Change your future.</span></h1>
+        <p>Rally Foundation helps young people aged 16 to 35 learn practical skills they can use to earn a living and build something of their own.</p>
+        <a href="#about" class="btn">Discover Our Mission</a>
+        <a href="#contact" class="btn btn-green">Join Our Movement</a>
+    </div>
+</section>
+
+<!-- ABOUT AND TEAM -->
+<section id="about">
+    <h2>Who We Are</h2>
+    <p>Rally Foundation helps young people learn skills, find mentors and start businesses of their own.</p>
+    <p>We don’t see young people as the leaders of tomorrow. They are already making things happen today, and we want to back them.</p>
+    <h2>Our Team</h2>
+    <ul class="team">
+        <li><img alt="Ahaamatsiko Angel" src="media/file3.jpg"><b>Ahaamatsiko Angel</b><span>Founder</span></li>
+        <li><img alt="Namuhoya Hilda Angel" src="media/file4.jpg"><b>Namuhoya Hilda Angel</b><span>Cofounder</span></li>
+        <li><img alt="Nakiguli Allen" src="media/file5.jpg"><b>Nakiguli Allen</b><span>Programs, Communications and Fundraising Manager</span></li>
+        <li><img alt="Nalutaaya Karen Maria" src="media/file6.jpg"><b>Nalutaaya Karen Maria</b><span>Media Projects Manager</span></li>
+        <li><img alt="Nawatti Martina Petronela" src="media/file7.jpg"><b>Nawatti Martina Petronela</b><span>Legal Advisor</span></li>
+        <li><img alt="Shivani Rathore" src="media/file8.jpg"><b>Shivani Rathore</b><span>Welfare Manager</span></li>
+        <li><img alt="Namanya Lauryn" src="media/file9.jpg"><b>Namanya Lauryn</b><span>Outreach Planner</span></li>
+    </ul>
+</section>
+
+<!-- VISION -->
+<section class="vision">
+    <h2>Our Vision</h2>
+    <p>We want to see young people with the skills and confidence to earn a living and make their communities better.</p>
+</section>
+
+<!-- PROGRAMMES -->
+<section class="values" id="programmes">
+    <h2 class="center">What We Do</h2>
+    <div class="cards">
+        <div class="card">
+            <div class="icon">🛠️</div>
+            <h3>Vocational Skills</h3>
+            <p>Hands-on training in trades like tailoring, carpentry and electrical work, so you leave with a skill people will pay for.</p>
+        </div>
+        <div class="card">
+            <div class="icon">💻</div>
+            <h3>Digital Skills</h3>
+            <p>Learn to use computers and phones for work, communication and business.</p>
+        </div>
+        <div class="card">
+            <div class="icon">🚀</div>
+            <h3>Entrepreneurship</h3>
+            <p>Turn your idea into a real business, with guidance on how to get started.</p>
+        </div>
+        <div class="card">
+            <div class="icon">🤝</div>
+            <h3>Mentorship</h3>
+            <p>Get advice from people who will listen, guide you and cheer you on.</p>
+        </div>
+        <div class="card">
+            <div class="icon">📈</div>
+            <h3>Financial Literacy</h3>
+            <p>Learn to save, manage your money and avoid common money mistakes.</p>
+        </div>
+        <div class="card">
+            <div class="icon">🌍</div>
+            <h3>Leadership Development</h3>
+            <p>Build your confidence, work well in a team and take an active part in your community.</p>
+        </div>
+    </div>
+</section>
+
+<!-- IMPACT -->
+<section id="impact">
+    <h2 class="center">Our Impact</h2>
+    <p class="center">Every skill you learn opens a door.</p>
+    <div class="work">
+        <figure><img alt="Drinks and hospitality" src="media/file10.jpg"><figcaption>Drinks and hospitality</figcaption></figure>
+        <figure><img alt="Hair and nail care" src="media/file11.jpg"><figcaption>Hair and nail care</figcaption></figure>
+        <figure><video controls playsinline preload="none" aria-label="Nail care" poster="media/file1.jpg" src="media/file12.mp4"></video><figcaption>Nail care</figcaption></figure>
+        <figure><video controls playsinline preload="none" aria-label="Car electronics" poster="media/file13.jpg" src="media/file14.mp4"></video><figcaption>Car electronics</figcaption></figure>
+        <figure><video controls playsinline preload="none" aria-label="Fashion and retail" poster="media/file15.jpg" src="media/file16.mp4"></video><figcaption>Fashion and retail</figcaption></figure>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <h2 class="center">Get in touch</h2>
+    <div class="contact-content">
+        <div>
+            <h3>RALLY FOUNDATION</h3>
+            <p><strong>Motto:</strong> TUSOBOLA – WE CAN!</p>
+            <p>Founder: <a href="tel:+256783483009">+256 783 483009</a></p>
+            <p>Cofounder: <a href="tel:+256771377047">+256 771 377047</a></p>
+            <p>Location: Mengo, Kampala, Uganda, opposite Hass Petroleum</p>
+        </div>
+        <form id="contactForm">
+            <input id="name" type="text" placeholder="Your Name" required>
+            <input id="email" type="email" placeholder="Your Email" required>
+            <input id="subject" type="text" placeholder="Subject" required>
+            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+            <button class="btn" type="submit" value="256783483009">Send to Founder</button>
+            <button class="btn" type="submit" value="256771377047">Send to Cofounder</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>© <span id="year"></span> Rally Foundation. All Rights Reserved.</p>
+</footer>
+
+<script>
+// Mobile navigation
+function toggleMenu() {
+    document.getElementById("navigation").classList.toggle("active");
+}
+function closeMenu() {
+    document.getElementById("navigation").classList.remove("active");
+}
+
+// Automatic copyright year
+document.getElementById("year").textContent = new Date().getFullYear();
+
+// Send the message through WhatsApp
+document.getElementById("contactForm").addEventListener("submit", function (event) {
+    event.preventDefault();
+    const value = id => document.getElementById(id).value.trim();
+    const text = "Subject: " + value("subject") + "\n" + value("message") +
+                 "\nFrom: " + value("name") + " (" + value("email") + ")";
+    window.open("https://wa.me/" + event.submitter.value + "?text=" + encodeURIComponent(text), "_blank");
+});
+</script>
+
+</body>
+</html>
